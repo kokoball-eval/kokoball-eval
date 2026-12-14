@@ -51,6 +51,10 @@
 - **서비스 (`triage_service`)**: Jira Cloud · Redmine 6.0 양방향 연동, 자동 배정, 스프린트 자동 이월, QA 대응·트리아지 품질 대시보드, 역할 권한, 채팅 접수(`/new`)
 - **품질 보증**: `pytest` + GitHub Actions CI **887개 시험** (가짜 모델 통합 · 재생 · 의존 방향 구조 규칙 · 실제 HTTP 차단 · 정합성 검사)
 
+<p>
+  <a href="https://www.mangomarket.ai.kr/service/llm-triage-eval?ref=llm-triage-eval&src=badge" target="_blank" rel="noopener"><img src="https://www.mangomarket.ai.kr/assets/img/bm/badge-light.svg" alt="llm-triage-eval - 검은망고 등록 서비스" width="220" height="48" /></a>
+</p>
+
 ### 📊 [findart-sft-rag](https://github.com/kokoball-eval/findart-sft-rag) `Team · SFT & Eval`
 > DART 기업 공시(FinDart) 기반 Qwen3-14B SFT·QLoRA · BM25 문맥 예산 RAG 질의응답 챗봇
 
@@ -111,7 +115,7 @@ flowchart LR
 ## 💡 Engineering Principles
 
 - **측정 전 기준 고정** — 평가 기준과 규칙은 결과를 보기 전에 커밋하고, 최종 평가셋은 봉인해 한 번만 실행합니다.
-- **기각된 가설도 근거로 남김** — 기준을 넘지 못한 시도(LLM 채점관·확신도 라우팅·단일 모델 규칙 필터 등)를 그대로 기록해 재현 가능한 의사결정 근거로 삼습니다.
+- **기각된 가설도 근거로 남김** — 기준을 넘지 못한 시도(LLM 채점관·확신도 라우팅·단일 모델 규칙 필터 등)를 투명하게 기록해 재현 가능한 의사결정 근거로 삼습니다.
 - **상위 결함의 하위 회귀화** — 실제 모델·E2E에서 발견한 결함은 단위·가짜 모델 통합 테스트로 내려 CI에서 재발을 막습니다.
 
 ---
