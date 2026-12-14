@@ -1,19 +1,19 @@
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-kyungmin--kim--qa-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kyungmin-kim-qa/)
-[![llm-triage-eval](https://img.shields.io/badge/Project-llm--triage--eval-0EA5E9?style=flat-square&logo=github&logoColor=white)](https://github.com/kokoball-eval/llm-triage-eval)
-[![TIL_LLM](https://img.shields.io/badge/TIL-Today%20I%20Learned-4B32C3?style=flat-square&logo=github&logoColor=white)](https://github.com/kokoball-eval/TIL_LLM)
+[![llm-triage-eval](https://img.shields.io/badge/대표%20프로젝트-llm--triage--eval-0EA5E9?style=flat-square&logo=github&logoColor=white)](https://github.com/kokoball-eval/llm-triage-eval)
+[![TIL_LLM](https://img.shields.io/badge/TIL-학습%20기록-4B32C3?style=flat-square&logo=github&logoColor=white)](https://github.com/kokoball-eval/TIL_LLM)
 [![검은망고 PC 프로그램 1위](https://img.shields.io/badge/검은망고-PC%20프로그램%201위%20·%20HOT-16A34A?style=flat-square)](https://www.mangomarket.ai.kr/service/llm-triage-eval)
-[![위비즈 협업 카드](https://img.shields.io/badge/webiz-PoC%20협업%20카드-4F46E5?style=flat-square)](https://webiz.im/collab/c/6d4e243e-d107-4531-9b21-952f19668efe)
+[![위비즈 협업 카드](https://img.shields.io/badge/위비즈-PoC%20협업%20카드-4F46E5?style=flat-square)](https://webiz.im/collab/c/6d4e243e-d107-4531-9b21-952f19668efe)
 
 </div>
 
 ---
 
-## 👋 About
+## 👋 소개
 
-**Game QA 8년 → Software QA · SDET · LLM Evaluation**
-감에 의존하던 품질 기준을 **측정·자동화·재현 가능한 검증 체계**로 만듭니다. *(KANT AI Bootcamp Private LLM 트랙)*
+**Game QA 8년 → Software QA · SDET · LLM Evaluation**<br>
+감에 의존하던 품질 기준을 **측정·자동화·재현 가능한 검증 체계**로 만듭니다. *(KANT AI 부트캠프 Private LLM 트랙)*
 
 ---
 
@@ -27,9 +27,9 @@
 
 ---
 
-## 📌 Featured Projects
+## 📌 주요 프로젝트
 
-### 🛡️ [llm-triage-eval](https://github.com/kokoball-eval/llm-triage-eval) `Solo · v2.0 Released · v1.7 In Progress`
+### 🛡️ [llm-triage-eval](https://github.com/kokoball-eval/llm-triage-eval) `1인 · v2.0 공개 · v1.7 진행 중`
 > 8GB VRAM 로컬 LLM 1차 버그 트리아지·평가 체계 & Jira·Redmine 연동 오픈소스 QA 도구
 
 - **평가** — 300건 평가셋(봉인 최종용 100건) · 26개 모델 B1/B2 검증 · 블라인드 날조 확인(**20/20** 일치)
@@ -42,14 +42,14 @@
 
 | 프로젝트 | 역할 | 핵심 성과 · 담당 |
 | :--- | :--- | :--- |
-| 📊 [**findart-sft-rag**](https://github.com/kokoball-eval/findart-sft-rag) | `SFT · Eval` | Qwen3-14B SFT·QLoRA · BM25 RAG (`sft-test-200` **36.5% → 59.0%**, `+22.5%p`) · 블라인드 검증 |
-| ⚓ [**maritime-rag-judge**](https://github.com/kokoball-eval/maritime-rag-judge) | `Judge 전담` | 해운 PDF RAG 3방식 비교 · RAGAS Faithfulness · Judge 4항목 · Langfuse 연동 |
-| 💌 [**love-code-saju-mbti**](https://github.com/kokoball-eval/love-code-saju-mbti) | `Eval · CI` | 해설 모델 비교 평가 · GitHub Actions PR 자동 검증 CI(`uv · ruff · pytest · npm`) |
-| 📚 [**TIL_LLM**](https://github.com/kokoball-eval/TIL_LLM) | `Archive` | LLM Eval · RAG · SFT · AI Agent · QA 자동화 학습 기록 |
+| 📊 [**findart-sft-rag**](https://github.com/kokoball-eval/findart-sft-rag) | `SFT · 평가` | Qwen3-14B SFT·QLoRA · BM25 RAG (`sft-test-200` **36.5% → 59.0%**, `+22.5%p`) · 블라인드 검증 |
+| ⚓ [**maritime-rag-judge**](https://github.com/kokoball-eval/maritime-rag-judge) | `채점 전담` | 해운 PDF RAG 3방식 비교 · RAGAS Faithfulness · 채점 4항목 · Langfuse 연동 |
+| 💌 [**love-code-saju-mbti**](https://github.com/kokoball-eval/love-code-saju-mbti) | `평가 · CI` | 해설 모델 비교 평가 · GitHub Actions PR 자동 검증 CI(`uv · ruff · pytest · npm`) |
+| 📚 [**TIL_LLM**](https://github.com/kokoball-eval/TIL_LLM) | `학습 기록` | LLM 평가 · RAG · SFT · AI Agent · QA 자동화 학습 기록 |
 
 ---
 
-## 🗺️ llm-triage-eval Roadmap
+## 🗺️ llm-triage-eval 로드맵
 
 ```mermaid
 flowchart LR
@@ -69,18 +69,18 @@ flowchart LR
 
 ---
 
-## 🏢 Experience · Game QA 8 Years
+## 🏢 경력 · 게임 QA 8년
 
 | 기간 | 회사 · 직무 | 핵심 성과 |
 | :--- | :--- | :--- |
-| `2024.07 – 2026.04` | **WEMADE XR** · 선임 QA | *Legend of Ymir* 국내·글로벌·Steam TQA/FQA 총괄 · AI Redmine 대시보드 구축 |
-| `2022.09 – 2024.07` | **WEMADE M** · QA | *MIR M* 글로벌 런칭 QA · 포스트모템 회고로 **이슈 발생률 약 -50% 감소** |
-| `2019.04 – 2022.09` | **스마일게이트** · QA | 공식 성능 QA 프로세스 신규 수립(`GCloud APM · PerfDog`) · 장비 통합 관리 |
-| `2018.07 – 2019.02` | **Blueside Inc.** · QA | *Kingdom Under Fire 2* 주간 BVT 재설계 · ISTQB 기준 우선순위 분류 |
+| `24.07–26.04` | **WEMADE XR** · 선임 QA | *Legend of Ymir* 국내·글로벌·Steam TQA/FQA 총괄 · AI Redmine 대시보드 구축 |
+| `22.09–24.07` | **WEMADE M** · QA | *MIR M* 글로벌 런칭 QA · 포스트모템 회고로 **이슈 발생률 약 -50% 감소** |
+| `19.04–22.09` | **스마일게이트** · QA | 공식 성능 QA 프로세스 신규 수립(`GCloud APM · PerfDog`) · 장비 통합 관리 |
+| `18.07–19.02` | **Blueside Inc.** · QA | *Kingdom Under Fire 2* 주간 BVT 재설계 · ISTQB 기준 우선순위 분류 |
 
 ---
 
-## 💡 Principles
+## 💡 작업 원칙
 
 - **기준 먼저 고정** — 평가 기준은 측정 전 커밋, 최종 세트는 봉인해 1회만 실행
 - **실패도 근거로 기록** — 미채택 시도(LLM 채점관·확신도 라우팅 등)까지 투명 공개
