@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2e28,50:1d4354,100:2d6a5b&height=185&section=header&text=KYUNGMIN%20KIM&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Game%20QA%208Y%20%C2%B7%20Software%20QA%20%C2%B7%20LLM%20Evaluation&descAlignY=64&descSize=16" alt="Kyeongmin Kim | Game QA 8Y · Software QA · LLM Evaluation" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2e28,50:1d4354,100:2d6a5b&height=185&section=header&text=KYEONGMIN%20KIM&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Game%20QA%208Y%20%C2%B7%20Software%20QA%20%C2%B7%20LLM%20Evaluation&descAlignY=64&descSize=16" alt="Kyeongmin Kim | Game QA 8Y · Software QA · LLM Evaluation" />
 
 <a href="https://github.com/kokoball-eval/llm-triage-eval"><img src="https://img.shields.io/badge/llm--triage--eval-1D4354?style=for-the-badge&logo=github&logoColor=white" alt="llm-triage-eval" /></a>
 <a href="https://www.linkedin.com/in/kyungmin-kim-qa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
