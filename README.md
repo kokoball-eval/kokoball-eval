@@ -16,10 +16,10 @@
 
 ## 👋 소개
 
-감에 의존하던 품질 기준을 **측정·자동화·재현 가능한 검증 체계**로 만듭니다. *(KANT AI 부트캠프 Private LLM 트랙)*
+감에 의존하던 품질 기준을 **측정·자동화·재현 가능한 검증 체계**로 만듭니다.
 
-- **지금 진행 중** — `llm-triage-eval` v1.7 자동 처리 개편: **7-a(자동 티켓 재정의) 채택** · **4번(QLoRA 학습) 경로 점검 진행 중**
-- **학습 중** — KANT AI 부트캠프 Private LLM 트랙(AI Agent · LLM 평가 · RAG · SFT) 및 [`TIL_LLM`](https://github.com/kokoball-eval/TIL_LLM) 기록
+- **핵심 프로젝트** — 로컬 LLM 1차 버그 트리아지·평가 체계 [`llm-triage-eval`](https://github.com/kokoball-eval/llm-triage-eval) 고도화 *(평가셋·회귀 게이트·자동 처리)*
+- **학습 · 기록** — KANT AI 부트캠프 Private LLM 트랙(LLM 평가 · RAG · SFT · AI Agent) 수강 및 [`TIL_LLM`](https://github.com/kokoball-eval/TIL_LLM) 정리
 
 ---
 
@@ -41,8 +41,8 @@ flowchart LR
     A["v1.0~v1.5\n평가셋·회귀 게이트"] --> B["v2.0\nJira·Redmine 서비스"]
     B --> C["v1.6\n300건·B1/B2 선발"]
     C --> D["v1.7 7-a\n자동 티켓 채택"]
-    D --> E["v1.7 4번\nQLoRA 학습"]
-    E --> F["4·6번 & D 최종\n(봉인 100건 1회)"]
+    D --> E["v1.7 자동 처리\nRAG·QLoRA 검증"]
+    E --> F["보안·경계 & D 최종\n(봉인 100건 1회)"]
 
     classDef done fill:#dcfce7,stroke:#16a34a,color:#14532d
     classDef now fill:#fef3c7,stroke:#d97706,color:#78350f
