@@ -8,7 +8,7 @@
 
 <br />
 
-**Game QA 8년** &nbsp;·&nbsp; **Software QA** &nbsp;·&nbsp; **SDET** &nbsp;·&nbsp; **LLM Evaluation**
+**Game QA 8년** &nbsp;·&nbsp; **Software QA** &nbsp;·&nbsp; **QA Automation** &nbsp;·&nbsp; **LLM Evaluation**
 
 </div>
 
