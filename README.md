@@ -1,10 +1,14 @@
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-kyungmin--kim--qa-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kyungmin-kim-qa/)
-[![llm-triage-eval](https://img.shields.io/badge/대표%20프로젝트-llm--triage--eval-0EA5E9?style=flat-square&logo=github&logoColor=white)](https://github.com/kokoball-eval/llm-triage-eval)
-[![TIL_LLM](https://img.shields.io/badge/TIL-학습%20기록-4B32C3?style=flat-square&logo=github&logoColor=white)](https://github.com/kokoball-eval/TIL_LLM)
-[![검은망고 PC 프로그램 1위](https://img.shields.io/badge/검은망고-PC%20프로그램%201위%20·%20HOT-16A34A?style=flat-square)](https://www.mangomarket.ai.kr/service/llm-triage-eval)
-[![위비즈 협업 카드](https://img.shields.io/badge/위비즈-PoC%20협업%20카드-4F46E5?style=flat-square)](https://webiz.im/collab/c/6d4e243e-d107-4531-9b21-952f19668efe)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2e28,50:1d4354,100:2d6a5b&height=185&section=header&text=KYUNGMIN%20KIM&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Game%20QA%208Y%20%C2%B7%20Software%20QA%20%C2%B7%20LLM%20Evaluation&descAlignY=64&descSize=16" alt="Kyungmin Kim | Game QA 8Y · Software QA · LLM Evaluation" />
+
+<a href="https://github.com/kokoball-eval/llm-triage-eval"><img src="https://img.shields.io/badge/llm--triage--eval-1D4354?style=for-the-badge&logo=github&logoColor=white" alt="llm-triage-eval" /></a>
+<a href="https://www.linkedin.com/in/kyungmin-kim-qa/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/kokoball-eval/TIL_LLM"><img src="https://img.shields.io/badge/TIL__LLM-2D6A5B?style=for-the-badge&logo=github&logoColor=white" alt="TIL_LLM" /></a>
+
+<br />
+
+**Game QA 8년** &nbsp;·&nbsp; **Software QA** &nbsp;·&nbsp; **SDET** &nbsp;·&nbsp; **LLM Evaluation**
 
 </div>
 
@@ -12,10 +16,9 @@
 
 ## 👋 소개
 
-**Game QA 8년 → Software QA · SDET · LLM Evaluation**<br>
 감에 의존하던 품질 기준을 **측정·자동화·재현 가능한 검증 체계**로 만듭니다. *(KANT AI 부트캠프 Private LLM 트랙)*
 
-- **지금 진행 중** — `llm-triage-eval` v1.7 자동 처리 개편: **7-a(자동 티켓 재정의) 채택** · **3번(BM25 사례 주입) 진행 중**
+- **지금 진행 중** — `llm-triage-eval` v1.7 자동 처리 개편: **7-a(자동 티켓 재정의) 채택** · **4번(QLoRA 학습) 경로 점검 진행 중**
 - **학습 중** — KANT AI 부트캠프 Private LLM 트랙(AI Agent · LLM 평가 · RAG · SFT) 및 [`TIL_LLM`](https://github.com/kokoball-eval/TIL_LLM) 기록
 
 ---
@@ -26,7 +29,7 @@
 > 8GB VRAM 로컬 LLM 1차 버그 트리아지·평가 체계 & Jira·Redmine 연동 오픈소스 QA 도구
 
 - **평가** — 300건 평가셋(봉인 최종용 100건) · 26개 모델 B1/B2 검증 · **v1.7 7-a 채택** · 블라인드 날조 확인(**20/20** 일치)
-- **서비스 · CI** — Jira·Redmine 양방향 연동 · 자동 배정 · QA 대시보드 · `pytest` **943개 시험**
+- **서비스 · CI** — Jira·Redmine 양방향 연동 · 자동 배정 · QA 대시보드 · `pytest` **962개 시험**
 - **외부 반응** — [검은망고](https://www.mangomarket.ai.kr/service/llm-triage-eval) **PC 프로그램 245개 중 1위 · 전체 13위 · HOT** · [위비즈 PoC 카드](https://webiz.im/collab/c/6d4e243e-d107-4531-9b21-952f19668efe)
 
 <p>
@@ -38,7 +41,7 @@ flowchart LR
     A["v1.0~v1.5\n평가셋·회귀 게이트"] --> B["v2.0\nJira·Redmine 서비스"]
     B --> C["v1.6\n300건·B1/B2 선발"]
     C --> D["v1.7 7-a\n자동 티켓 채택"]
-    D --> E["v1.7 3번\nBM25 사례 주입"]
+    D --> E["v1.7 4번\nQLoRA 학습"]
     E --> F["4·6번 & D 최종\n(봉인 100건 1회)"]
 
     classDef done fill:#dcfce7,stroke:#16a34a,color:#14532d
@@ -48,6 +51,8 @@ flowchart LR
     class E now
     class F next
 ```
+
+<sub>* 모든 수치와 시험 개수(pytest 962개)는 커밋된 CI 기준이며, 최종 평가셋 100건은 봉인 상태입니다.</sub>
 
 ---
 
