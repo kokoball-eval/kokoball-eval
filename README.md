@@ -25,11 +25,11 @@
 
 ## 📌 대표 프로젝트 · llm-triage-eval
 
-### 🛡️ [llm-triage-eval](https://github.com/kokoball-eval/llm-triage-eval) `1인 · v2.0 공개 · v1.7 진행 중`
+### 🛡️ [llm-triage-eval](https://github.com/kokoball-eval/llm-triage-eval) `1인 · v2.0 공개 · v1.7 마감`
 > 8GB VRAM 로컬 LLM 1차 버그 트리아지·평가 체계 & Jira·Redmine 연동 오픈소스 QA 도구
 
-- **평가** — 300건 평가셋(봉인 최종용 100건) · 26개 모델 B1/B2 검증 · **v1.7 7-a 채택** · 블라인드 날조 확인(**20/20** 일치)
-- **서비스 · CI** — Jira·Redmine 양방향 연동 · 자동 배정 · QA 대시보드 · `pytest` **1,002개 시험**
+- **평가** — 300건 평가셋(봉인 100건 보존) · 26개 모델 B1/B2 · **v1.7 14단계 마감**(7-a·R9 채택, 28.1%→70.1% · 출시 보류)
+- **서비스 · CI** — Jira·Redmine 양방향 연동 · 자동 배정 · QA 대시보드 · `pytest` **1,042개 시험**
 - **외부 반응** — [검은망고](https://www.mangomarket.ai.kr/service/llm-triage-eval) **PC 프로그램 245개 중 1위 · 전체 13위 · HOT** · [위비즈 PoC 카드](https://webiz.im/collab/c/6d4e243e-d107-4531-9b21-952f19668efe)
 
 <p>
@@ -40,9 +40,9 @@
 flowchart LR
     A["v1.0~v1.5\n평가셋·회귀 게이트"] --> B["v2.0\nJira·Redmine 서비스"]
     B --> C["v1.6\n300건·B1/B2 선발"]
-    C --> D["v1.7 7-a\n자동 티켓 채택"]
-    D --> E["v1.7 자동 처리\nRAG·QLoRA 검증"]
-    E --> F["보안·경계 & D 최종\n(봉인 100건 1회)"]
+    C --> D["v1.7 14단계 마감\n7-a·R9 채택 (출시 보류)"]
+    D --> E["v1.8 계획\n기준서·모듈·칸 모순"]
+    E --> F["D 최종 판정\n(봉인 100건 보존)"]
 
     classDef done fill:#dcfce7,stroke:#16a34a,color:#14532d
     classDef now fill:#fef3c7,stroke:#d97706,color:#78350f
@@ -52,7 +52,7 @@ flowchart LR
     class F next
 ```
 
-<sub>* 모든 수치와 시험 개수(pytest 1,002개)는 커밋된 CI 기준이며, 최종 평가셋 100건은 봉인 상태입니다.</sub>
+<sub>* 모든 수치와 시험 개수(pytest 1,042개)는 커밋된 CI 기준이며, 최종 평가셋 100건은 봉인 상태입니다.</sub>
 
 ---
 
