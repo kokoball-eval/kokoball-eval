@@ -62,7 +62,7 @@ flowchart LR
 
 | 기간 | 회사 · 직무 | 핵심 성과 |
 | :--- | :--- | :--- |
-| `24.07–26.04` | **WEMADE XR** · 선임 QA | **QA 8명 실무 총괄 · FQA 신설(4.5일→1~3시간)** · *Legend of Ymir* 글로벌·Steam 출시 · AI Redmine 대시보드 |
+| `24.07–26.04` | **WEMADE XR** · 선임 QA | **QA 8명 실무 총괄 · FQA 파트 신설** · *Legend of Ymir* 글로벌·Steam 출시 · AI Redmine 대시보드 |
 | `22.09–24.07` | **WEMADE M** · QA | *MIR M* 글로벌 런칭 QA · 포스트모템 회고로 **이슈 발생률 약 -50% 감소** |
 | `19.04–22.09` | **스마일게이트** · QA | 성능 QA 프로세스 수립(**퍼블리셔 기준 통과·출시 승인 기여**, `GCloud APM · PerfDog`) · 장비 통합 관리 |
 | `18.07–19.02` | **Blueside Inc.** · QA | *Kingdom Under Fire 2* 주간 BVT 재설계 · ISTQB 기준 우선순위 분류 |
