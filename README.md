@@ -29,7 +29,7 @@
 > 8GB VRAM 로컬 LLM 1차 버그 트리아지·평가 체계 & Jira·Redmine 연동 오픈소스 QA 도구
 
 - **평가** — 300건 평가셋(봉인 최종용 100건) · 26개 모델 B1/B2 검증 · **v1.7 7-a 채택** · 블라인드 날조 확인(**20/20** 일치)
-- **서비스 · CI** — Jira·Redmine 양방향 연동 · 자동 배정 · QA 대시보드 · `pytest` **962개 시험**
+- **서비스 · CI** — Jira·Redmine 양방향 연동 · 자동 배정 · QA 대시보드 · `pytest` **1,002개 시험**
 - **외부 반응** — [검은망고](https://www.mangomarket.ai.kr/service/llm-triage-eval) **PC 프로그램 245개 중 1위 · 전체 13위 · HOT** · [위비즈 PoC 카드](https://webiz.im/collab/c/6d4e243e-d107-4531-9b21-952f19668efe)
 
 <p>
@@ -52,17 +52,17 @@ flowchart LR
     class F next
 ```
 
-<sub>* 모든 수치와 시험 개수(pytest 962개)는 커밋된 CI 기준이며, 최종 평가셋 100건은 봉인 상태입니다.</sub>
+<sub>* 모든 수치와 시험 개수(pytest 1,002개)는 커밋된 CI 기준이며, 최종 평가셋 100건은 봉인 상태입니다.</sub>
 
 ---
 
 ## 🏢 경력 · 게임 QA 8년
 
-> 테스트 실행 → 프로세스 설계 → 파트 신설 → 10명 총괄 → AI 검증으로 범위를 넓혀 왔습니다.
+> 테스트 실행 → 프로세스 설계 → 파트 신설 → 8명 총괄 → AI 검증으로 범위를 넓혀 왔습니다.
 
 | 기간 | 회사 · 직무 | 핵심 성과 |
 | :--- | :--- | :--- |
-| `24.07–26.04` | **WEMADE XR** · 선임 QA | **QA 10명 총괄 · FQA 파트 신설** · *Legend of Ymir* 글로벌·Steam 출시 · AI Redmine 대시보드 |
+| `24.07–26.04` | **WEMADE XR** · 선임 QA | **QA 8명 실무 총괄 · FQA 신설(4.5일→1~3시간)** · *Legend of Ymir* 글로벌·Steam 출시 · AI Redmine 대시보드 |
 | `22.09–24.07` | **WEMADE M** · QA | *MIR M* 글로벌 런칭 QA · 포스트모템 회고로 **이슈 발생률 약 -50% 감소** |
 | `19.04–22.09` | **스마일게이트** · QA | 성능 QA 프로세스 수립(**퍼블리셔 기준 통과·출시 승인 기여**, `GCloud APM · PerfDog`) · 장비 통합 관리 |
 | `18.07–19.02` | **Blueside Inc.** · QA | *Kingdom Under Fire 2* 주간 BVT 재설계 · ISTQB 기준 우선순위 분류 |
