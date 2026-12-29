@@ -18,19 +18,20 @@
 
 감에 의존하던 품질 기준을 **측정·자동화·재현 가능한 검증 체계**로 만듭니다.
 
-- **핵심 프로젝트** — 로컬 LLM 1차 버그 트리아지·평가 체계 [`llm-triage-eval`](https://github.com/kokoball-eval/llm-triage-eval) 고도화 *(평가셋·회귀 게이트·자동 처리)*
+- **핵심 프로젝트** — 로컬 LLM 1차 버그 트리아지·평가 체계 [`llm-triage-eval`](https://github.com/kokoball-eval/llm-triage-eval) 고도화 *(평가셋·회귀 게이트·사람 검토 서비스)*
 - **학습 · 기록** — KANT AI 부트캠프 Private LLM 트랙(LLM 평가 · RAG · SFT · AI Agent) 수강 및 [`TIL_LLM`](https://github.com/kokoball-eval/TIL_LLM) 정리
 
 ---
 
 ## 📌 대표 프로젝트 · llm-triage-eval
 
-### 🛡️ [llm-triage-eval](https://github.com/kokoball-eval/llm-triage-eval) `1인 · v2.0 공개 · v1.7 마감`
+### 🛡️ [llm-triage-eval](https://github.com/kokoball-eval/llm-triage-eval) `1인 · v2.2.0 공개 · 자동 처리는 보류`
 > 8GB VRAM 로컬 LLM 1차 버그 트리아지·평가 체계 & Jira·Redmine 연동 오픈소스 QA 도구
 
-- **평가** — 300건 평가셋(봉인 100건 보존) · 26개 모델 B1/B2 · **v1.7 14단계 마감**(7-a·R9 채택, 28.1%→70.1% · 출시 보류)
-- **서비스 · CI** — Jira·Redmine 양방향 연동 · 자동 배정 · QA 대시보드 · `pytest` **1,042개 시험**
-- **외부 반응** — [검은망고](https://www.mangomarket.ai.kr/service/llm-triage-eval) **PC 프로그램 245개 중 1위 · 전체 13위 · HOT** · [위비즈 PoC 카드](https://webiz.im/collab/c/6d4e243e-d107-4531-9b21-952f19668efe)
+- **평가** — 평가셋 520건(합성 300 · 실제 앱스토어 리뷰 220, 각각 100건씩 봉인) · 사람 확인 없이 넘길 답의 정답률 **합성 78.6% · 실제 리뷰 43.8%** → 출시 기준 90% 미달로 **자동 처리 보류**
+- **서비스** — [`v2.2.0`](https://github.com/kokoball-eval/llm-triage-eval/releases/tag/v2.2.0)에서 모델을 `gemma4:12b`로 교체 · 사람이 고칠 칸 건당 **3.7 → 1.8칸**(개발용 실제 리뷰 120건, 줄어든 칸의 87%는 버그가 아닌 글) · 대신 응답은 1.9 → 6.5초로 느려지고, Critical이 아닌데 긴급으로 올린 응답은 720개 중 14 → 51개로 늘어남
+- **연동 · CI** — Jira·Redmine 양방향 연동 · 자동 배정 · QA 대시보드 · `pytest` **2,318개 시험**
+- **외부 반응** — [검은망고](https://www.mangomarket.ai.kr/service/llm-triage-eval) 등록 *(2026년 12월 중순 PC 프로그램 245개 중 1위)* · [위비즈 PoC 카드](https://webiz.im/collab/c/6d4e243e-d107-4531-9b21-952f19668efe)
 
 <p>
   <a href="https://www.mangomarket.ai.kr/service/llm-triage-eval?ref=llm-triage-eval&src=badge" target="_blank" rel="noopener"><img src="https://www.mangomarket.ai.kr/assets/img/bm/badge-light.svg" alt="llm-triage-eval - 검은망고 등록 서비스" width="220" height="48" /></a>
@@ -40,19 +41,20 @@
 flowchart LR
     A["v1.0~v1.5\n평가셋·회귀 게이트"] --> B["v2.0\nJira·Redmine 서비스"]
     B --> C["v1.6\n300건·B1/B2 선발"]
-    C --> D["v1.7 14단계 마감\n7-a·R9 채택 (출시 보류)"]
-    D --> E["v1.8 계획\n기준서·모듈·칸 모순"]
-    E --> F["D 최종 판정\n(봉인 100건 보존)"]
+    C --> D["v1.7 마감\n14단계 중 2개 채택"]
+    D --> E["v1.8 마감\n실제 리뷰로 측정 (출시 보류)"]
+    E --> F["v2.2.0 공개\n모델 교체·검토 경고"]
+    F --> G["자동 처리\n(기준·봉인 200건 통과 후)"]
 
     classDef done fill:#dcfce7,stroke:#16a34a,color:#14532d
     classDef now fill:#fef3c7,stroke:#d97706,color:#78350f
     classDef next fill:#f3f4f6,stroke:#9ca3af,color:#374151
-    class A,B,C,D done
-    class E now
-    class F next
+    class A,B,C,D,E done
+    class F now
+    class G next
 ```
 
-<sub>* 모든 수치와 시험 개수(pytest 1,042개)는 커밋된 CI 기준이며, 최종 평가셋 100건은 봉인 상태입니다.</sub>
+<sub>* 시험 개수는 CI에서 통과한 수, 성능 수치는 개발용 세트 기준입니다. 봉인한 최종 평가셋 200건은 아직 열지 않았습니다.</sub>
 
 ---
 
