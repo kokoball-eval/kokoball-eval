@@ -25,11 +25,12 @@
 
 ## 📌 대표 프로젝트 · llm-triage-eval
 
-### 🛡️ [llm-triage-eval](https://github.com/kokoball-eval/llm-triage-eval) `1인 · v2.2.0 공개 · 자동 처리는 보류`
+### 🛡️ [llm-triage-eval](https://github.com/kokoball-eval/llm-triage-eval) `1인 · v2.2.0 공개`
 > 8GB VRAM 로컬 LLM 1차 버그 트리아지·평가 체계 & Jira·Redmine 연동 오픈소스 QA 도구
 
-- **평가** — 평가셋 520건(합성 300 · 실제 앱스토어 리뷰 220, 각각 100건씩 봉인) · 사람 확인 없이 넘길 답의 정답률 **합성 78.6% · 실제 리뷰 43.8%** → 출시 기준 90% 미달로 **자동 처리 보류**
-- **서비스** — [`v2.2.0`](https://github.com/kokoball-eval/llm-triage-eval/releases/tag/v2.2.0)에서 모델을 `gemma4:12b`로 교체 · 사람이 고칠 칸 건당 **3.7 → 1.8칸**(개발용 실제 리뷰 120건, 줄어든 칸의 87%는 버그가 아닌 글) · 대신 응답은 1.9 → 6.5초로 느려지고, Critical이 아닌데 긴급으로 올린 응답은 720개 중 14 → 51개로 늘어남
+- **서비스** — [`v2.2.0`](https://github.com/kokoball-eval/llm-triage-eval/releases/tag/v2.2.0) 모델(`gemma4:12b`)·확인 단계 교체 · 놓친 Critical **99 → 12개**(합성 글, 정답이 Critical인 응답 324개 중) · 핵심 세 칸 정답률 **37.4 → 69.3%**(합성 글 200건, 내부 이슈 형식은 79.5%) · 사람이 고칠 칸 건당 **3.7 → 1.8칸**(실제 리뷰 120건)
+- **평가** — 평가셋 520건(합성 300 · 실제 앱스토어 리뷰 220, 각각 100건씩 봉인) · 비교 실행 전에 기준을 커밋하고 최종 세트는 한 번만 실행
+- **다음 목표** — 링크 하나로 등록과 담당자 배정까지 끝내는 자동 처리 · 봉인한 두 세트(100건씩)를 모두 통과하면 켬
 - **연동 · CI** — Jira·Redmine 양방향 연동 · 자동 배정 · QA 대시보드 · `pytest` **2,318개 시험**
 - **외부 반응** — [검은망고](https://www.mangomarket.ai.kr/service/llm-triage-eval) 등록 *(2026년 12월 중순 PC 프로그램 245개 중 1위)* · [위비즈 PoC 카드](https://webiz.im/collab/c/6d4e243e-d107-4531-9b21-952f19668efe)
 
@@ -42,7 +43,7 @@ flowchart LR
     A["v1.0~v1.5\n평가셋·회귀 게이트"] --> B["v2.0\nJira·Redmine 서비스"]
     B --> C["v1.6\n300건·B1/B2 선발"]
     C --> D["v1.7 마감\n14단계 중 2개 채택"]
-    D --> E["v1.8 마감\n실제 리뷰로 측정 (출시 보류)"]
+    D --> E["v1.8 마감\n실제 리뷰로 측정"]
     E --> F["v2.2.0 공개\n모델 교체·검토 경고"]
     F --> G["자동 처리\n(기준·봉인 200건 통과 후)"]
 
